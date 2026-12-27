@@ -35,9 +35,9 @@
       <td>Holy Quran Android application built with Flutter &amp; Dart</td>
     </tr>
     <tr>
-      <td><a href="https://github.com/tstarig/kalakla"><b>kalakla</b></a></td>
+      <td><a href="https://github.com/tstarig/nour-backup"><b>nour-backup</b></a></td>
       <td>GitHub Repository</td>
-      <td>Code backup &amp; utilities repository</td>
+      <td>Personal code backup &amp; archive</td>
     </tr>
   </tbody>
 </table>
