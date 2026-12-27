@@ -26,17 +26,17 @@
   <tbody>
     <tr>
       <td><a href="https://play.google.com/store/apps/details?id=com.nour.alhuda.app"><b>نور الهدى (Nour Al-Huda)</b></a></td>
-      <td><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-Android-3DDC84?style=flat-square" /></td>
+      <td>Google Play · Android</td>
       <td>Flutter &amp; Dart Android app (offline support, audio playback, themes)</td>
     </tr>
     <tr>
       <td><a href="https://play.google.com/store/apps/details?id=com.nour.alhuda.quran"><b>Mushafi – Holy Quran</b></a></td>
-      <td><img alt="Google Play" src="https://img.shields.io/badge/Google_Play-Android-3DDC84?style=flat-square" /></td>
+      <td>Google Play · Android</td>
       <td>Holy Quran Android application built with Flutter &amp; Dart</td>
     </tr>
     <tr>
       <td><a href="https://github.com/tstarig/kalakla"><b>kalakla</b></a></td>
-      <td><img alt="GitHub" src="https://img.shields.io/badge/GitHub-Repo-181717?style=flat-square&logo=github&logoColor=white" /></td>
+      <td>GitHub Repository</td>
       <td>Code backup &amp; utilities repository</td>
     </tr>
   </tbody>
