@@ -2,6 +2,10 @@
 
 <p>Welcome to my page!<br/> I'm <b>Tariq (طارق)</b>, Mobile App Developer (Flutter &amp; Dart) &amp; Python Automation Enthusiast from <b>Saudi Arabia (KSA)</b>, based in <b>Riyadh</b>.</p>
 
+<p>
+  <img src="https://komarev.com/ghpvc/?username=tstarig&label=Profile%20Views&color=0e75b6&style=flat" alt="tstarig profile views" />
+</p>
+
 <h3>Things I code with</h3>
 <p>
   <img alt="Flutter" src="https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
@@ -49,6 +53,12 @@
   <li><b>Quality &amp; testing</b> — Closed-testing feedback, memory optimization, and clean release builds.</li>
   <li><b>Hackintosh &amp; OS tinkering</b> — OpenCore EFI setup and dual-booting macOS (Monterey &amp; Ventura) alongside Windows on a Dell PC.</li>
 </ul>
+
+<h3>📊 GitHub Stats</h3>
+<p align="left">
+  <img src="https://github-readme-stats.vercel.app/api?username=tstarig&show_icons=true&theme=tokyonight" alt="tstarig GitHub stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tstarig&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
 
 <h3>Where to find me</h3>
 <p>
