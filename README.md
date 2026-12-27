@@ -47,11 +47,12 @@
   <li><b>Building &amp; maintaining Android apps</b> — Flutter &amp; Dart development, performance tuning, and Google Play releases.</li>
   <li><b>Python &amp; automation</b> — Data processing, spreadsheets, and workflow scripting.</li>
   <li><b>Quality &amp; testing</b> — Closed-testing feedback, memory optimization, and clean release builds.</li>
+  <li><b>Hackintosh &amp; OS tinkering</b> — OpenCore EFI setup and dual-booting macOS (Monterey &amp; Ventura) alongside Windows on a Dell PC.</li>
 </ul>
 
 <h3>Where to find me</h3>
 <p>
-  <a href="https://github.com/tstarig"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.nour.alhuda.app"><img alt="Nour Al-Huda" src="https://img.shields.io/badge/Nour_Al--Huda-Google_Play-3DDC84?style=for-the-badge" /></a>
-  <a href="https://play.google.com/store/apps/details?id=com.nour.alhuda.quran"><img alt="Mushafi" src="https://img.shields.io/badge/Mushafi-Google_Play-02569B?style=for-the-badge" /></a>
+  <a href="https://github.com/tstarig">GitHub</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.nour.alhuda.app">نور الهدى (Google Play)</a> ·
+  <a href="https://play.google.com/store/apps/details?id=com.nour.alhuda.quran">Mushafi – Holy Quran (Google Play)</a>
 </p>
