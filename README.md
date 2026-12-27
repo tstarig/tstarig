@@ -54,12 +54,6 @@
   <li><b>Hackintosh &amp; OS tinkering</b> — OpenCore EFI setup and dual-booting macOS (Monterey &amp; Ventura) alongside Windows on a Dell PC.</li>
 </ul>
 
-<h3>📊 GitHub Stats</h3>
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=tstarig&show_icons=true&theme=tokyonight" alt="tstarig GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tstarig&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
 <h3>Where to find me</h3>
 <p>
   <a href="https://github.com/tstarig">GitHub</a> ·
